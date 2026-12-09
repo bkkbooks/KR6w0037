@@ -8,7 +8,7 @@ body:
   hash: sha256:101be59d125f59d95b24b522394e343c4ac328cbf66934be1128d6fa22012670
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第五本, id: KR6w0037_D_5a-juan-start, juan_n: 5a, jhead: 唯識義卷第五本}
-  - {type: 其他, offset: 5248, content: 第六修證位次門, id: KR6w0037_D_5a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5248, content: 第六修證位次門, id: KR6w0037_D_5a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15911, content: 唯識義卷第五本終, id: KR6w0037_D_5a-juan-end, juan_n: 5a, jhead: 唯識義卷第五本終}
 metadata:
   title: 唯識義
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:32fcff14df093fd42476f81681811a4c7c39df6a0c50f167d6ef2fcaaca33e2d
+hash: sha256:b013045cda3558eed6c2b949a5abd88d270dd681cb38cd8c8a9ad63e93a1d0c5

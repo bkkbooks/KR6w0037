@@ -8,7 +8,7 @@ body:
   hash: sha256:c2f81738161a9f6b005f4b888b5f5ad1b7c84438d8fad351be9b30d9ac8afae4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第六末, id: KR6w0037_D_6b-juan-start, juan_n: 6b, jhead: 唯識義卷第六末}
-  - {type: 其他, offset: 12184, content: 第十歸攝二空門, id: KR6w0037_D_6b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 12184, content: 第十歸攝二空門, id: KR6w0037_D_6b-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16734, content: 唯識義卷第六末終　明曆四戊戌年　六月吉祥　板行, id: KR6w0037_D_6b-juan-end, juan_n: 6b, jhead: 唯識義卷第六末終　明曆四戊戌年　六月吉祥　板行}
 metadata:
   title: 唯識義
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:92f30e9ed8194e63d522189f6fb6d104860b63be4a7dcc55fc84e846aa9b318e
+hash: sha256:f81cc93a66811bed32110a8b111feb18f15daf609bc926c242ac1f579dfaa11b

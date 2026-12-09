@@ -4,7 +4,7 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
   markers:
-  - {type: 卷, offset: 0, content: 卷第一本, id: KR6w0037_D_000-mulu-1, 'n': 1a}
+  - {type: 'cbeta:mulu', offset: 0, content: 卷第一本, id: KR6w0037_D_000-mulu-1, 'n': 1a, mulu_type: 卷}
 body:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:c4c6d3f9c8259587dbbcc76c223fb59501525b610a7a935e2f881017f80c753c
+hash: sha256:6d35c024565569cea36ef011e6a99b8c915c58974f2e791162f23c2117336ea8

@@ -9,7 +9,7 @@ body:
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第二末, id: KR6w0037_D_2b-juan-start, juan_n: 2b, jhead: 唯識義卷第二末}
   - {type: 'cbeta:juan-end', offset: 7741, content: 唯識義卷第二末終, id: KR6w0037_D_2b-juan-end, juan_n: 2b, jhead: 唯識義卷第二末終}
-  - {type: 卷, offset: 7741, content: 卷第三本, id: KR6w0037_D_2b-mulu-1, 'n': 3a}
+  - {type: 'cbeta:mulu', offset: 7741, content: 卷第三本, id: KR6w0037_D_2b-mulu-1, 'n': 3a, mulu_type: 卷}
 metadata:
   title: 唯識義
   edition:
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:0cbfd5ccccc0dc4aee938b0092fa3f581a4719213e6bb1f95f03a8c2d49abf68
+hash: sha256:d1727af2cfa0ff4b009ebef10b1a21b010f24e9c1b2c680824b7228986d90735

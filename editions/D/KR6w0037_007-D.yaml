@@ -8,10 +8,10 @@ body:
   hash: sha256:92cd5c7e54022318bd0942506710e1293fe2fee96cfd153c21d28da1677d1947
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第三之末, id: KR6w0037_D_3b-juan-start, juan_n: 3b, jhead: 唯識義卷第三之末}
-  - {type: 其他, offset: 4, content: 第二辨名門, id: KR6w0037_D_3b-mulu-1, level: '1'}
-  - {type: 其他, offset: 4043, content: 第三離合會釋門, id: KR6w0037_D_3b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 第二辨名門, id: KR6w0037_D_3b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4043, content: 第三離合會釋門, id: KR6w0037_D_3b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10267, content: 唯識義卷第三之末終, id: KR6w0037_D_3b-juan-end, juan_n: 3b, jhead: 唯識義卷第三之末終}
-  - {type: 卷, offset: 10267, content: 卷第四本, id: KR6w0037_D_3b-mulu-3, 'n': 4a}
+  - {type: 'cbeta:mulu', offset: 10267, content: 卷第四本, id: KR6w0037_D_3b-mulu-3, 'n': 4a, mulu_type: 卷}
 metadata:
   title: 唯識義
   edition:
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:a3fbfc8d045498e206929df4b865eb0cc3c4e62511423cfa3d51311560af8571
+hash: sha256:4afd5a7bd9ef3e851e213bca076dba4190524e6006b822f708ae8e7d1c8043c3

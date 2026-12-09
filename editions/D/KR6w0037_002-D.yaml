@@ -8,8 +8,8 @@ body:
   hash: sha256:39c29199864e9b965447e8a1d4db1bd42dd2888a3b9bc685f04ab91a9357b1bb
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第一本, id: KR6w0037_D_1a-juan-start, juan_n: 1a, jhead: 唯識義卷第一本}
-  - {type: 其他, offset: 4, content: 十門, id: KR6w0037_D_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 220, content: 第一出躰門, id: KR6w0037_D_1a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 4, content: 十門, id: KR6w0037_D_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 220, content: 第一出躰門, id: KR6w0037_D_1a-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11009, content: 唯識義卷第一本終, id: KR6w0037_D_1a-juan-end, juan_n: 1a, jhead: 唯識義卷第一本終}
 metadata:
   title: 唯識義
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:6b046ef332b4f2888330e28d7fe07ab1dac650f5f167e1215237185748f52022
+hash: sha256:a64e5e6ddc99abc8c3804a635dd00b91a4dacc3b3132463eddaa5942d6eda848

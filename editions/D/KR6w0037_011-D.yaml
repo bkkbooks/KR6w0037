@@ -8,10 +8,10 @@ body:
   hash: sha256:0bbe47b1acc9745931543288dfdabaedcf8521fdbae2cd72473ca53e12b631e3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第五末, id: KR6w0037_D_5b-juan-start, juan_n: 5b, jhead: 唯識義卷第五末}
-  - {type: 其他, offset: 11602, content: 第七觀法何性門, id: KR6w0037_D_5b-mulu-1, level: '1'}
-  - {type: 其他, offset: 14415, content: 第八諸地依起門, id: KR6w0037_D_5b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 11602, content: 第七觀法何性門, id: KR6w0037_D_5b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14415, content: 第八諸地依起門, id: KR6w0037_D_5b-mulu-2, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16226, content: 唯識義卷第五末終, id: KR6w0037_D_5b-juan-end, juan_n: 5b, jhead: 唯識義卷第五末終}
-  - {type: 卷, offset: 16226, content: 卷第六本, id: KR6w0037_D_5b-mulu-3, 'n': 6a}
+  - {type: 'cbeta:mulu', offset: 16226, content: 卷第六本, id: KR6w0037_D_5b-mulu-3, 'n': 6a, mulu_type: 卷}
 metadata:
   title: 唯識義
   edition:
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:33980f0eee13890d0b8da5253c44adc1a93407c319b225bc68139073325b7547
+hash: sha256:d2ddcea3844ab506e52fba80e28f288f0ecf3d58807b8210cb2b51f4ff3fc5ef

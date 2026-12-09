@@ -8,7 +8,7 @@ body:
   hash: sha256:d19a07b22fe6f1b37a12fd01bd1cef7330e69b3fbe3d10b63433c61b0e8a6311
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 唯識義卷第六本, id: KR6w0037_D_6a-juan-start, juan_n: 6a, jhead: 唯識義卷第六本}
-  - {type: 其他, offset: 8519, content: 第九斷諸障染門, id: KR6w0037_D_6a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8519, content: 第九斷諸障染門, id: KR6w0037_D_6a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 15902, content: 唯識義卷第六本終, id: KR6w0037_D_6a-juan-end, juan_n: 6a, jhead: 唯識義卷第六本終}
 metadata:
   title: 唯識義
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/D/D37/D37n8896.xml
     old_id: D37n8896
-hash: sha256:549aa65179b7e588fa3def737b70b7270c537be29e3790fec8950841ec91f767
+hash: sha256:f719f19bc8febcd1a52a5aa4f5cb87e3c11757ec396353c0363b3de3a1f9f966
